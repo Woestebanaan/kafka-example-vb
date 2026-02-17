@@ -1,3 +1,5 @@
+Imports System.IO
+Imports System.Threading
 Imports Azure.Core
 Imports Azure.Identity
 Imports Confluent.Kafka
